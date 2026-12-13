@@ -1,14 +1,23 @@
 {
   "id": "erika.progress_strip",
   "name": "底部进度条",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minHostVersion": "0.1.0",
-  "description": "在画面最下面显示一条细线，长度就是播放进度，收起控制栏时也看得出播到了哪里。",
+  "description": "在播放画面最底部绘制一条 2pt 极细进度线，收起控制栏沉浸看番时也能一眼掌握当前播放进度，支持在弹幕菜单中自定义颜色。",
   "author": "Erika",
   "category": "appearance",
-  "permissions": ["player.overlay"],
+  "permissions": [
+    "player.overlay"
+  ],
   "icon": "icon.png",
   "iconId": "slider.horizontal.3",
+  "media": [
+    {
+      "src": "media/demo.gif",
+      "kind": "gif",
+      "caption": "无控制栏沉浸画面底部显示极细进度条，并支持切换红/橙/绿/强调色"
+    }
+  ],
   "main": "main.js",
   "priority": 50
 }

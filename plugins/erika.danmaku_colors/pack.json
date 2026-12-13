@@ -1,14 +1,23 @@
 {
   "id": "erika.danmaku_colors",
   "name": "更多弹幕颜色",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minHostVersion": "0.1.0",
-  "description": "发送弹幕时，除了白、黑、黄、绿、红、蓝，再多出 NipaPlay 的其余九种颜色。",
+  "description": "在发送弹幕气泡中扩展 NipaPlay 的其余 9 种预设色（橙、橙黄、金黄、黄绿、青、天蓝、玫红、深灰、灰），让发弹幕配色更丰富。",
   "author": "Erika",
   "category": "danmaku",
-  "permissions": ["danmaku.modify"],
+  "permissions": [
+    "danmaku.modify"
+  ],
   "icon": "icon.png",
   "iconId": "paintpalette",
+  "media": [
+    {
+      "src": "media/demo.gif",
+      "kind": "gif",
+      "caption": "在发送弹幕面板中实时点选扩展的 9 种弹幕颜色并发送"
+    }
+  ],
   "main": "main.js",
   "priority": 50
 }

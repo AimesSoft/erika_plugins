@@ -1,14 +1,23 @@
 {
   "id": "erika.download_quick_select",
   "name": "下载快速选择",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minHostVersion": "0.1.0",
-  "description": "添加下载时列出以前下载过的文件夹，以及媒体库里名字和种子对得上的番剧所在的文件夹，点一下就下到那里。",
+  "description": "添加下载时自动列出历史下载目录与媒体库中名称匹配的番剧所在文件夹，一键选定目标路径，让新剧集直接归档到对应番剧目录。",
   "author": "Erika",
   "category": "tools",
-  "permissions": ["library.read"],
+  "permissions": [
+    "library.read"
+  ],
   "icon": "icon.png",
   "iconId": "folder",
+  "media": [
+    {
+      "src": "media/demo.gif",
+      "kind": "gif",
+      "caption": "添加下载弹窗中根据种子名智能匹配媒体库番剧目录与历史目录并一键点选"
+    }
+  ],
   "main": "main.js",
   "priority": 50
 }

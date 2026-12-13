@@ -1,14 +1,23 @@
 {
   "id": "erika.danmaku_density",
   "name": "弹幕密度图",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minHostVersion": "0.1.0",
-  "description": "在画面最下面画出整集弹幕的疏密，一眼看出哪里最热闹。",
+  "description": "在播放画面最底部绘制整集弹幕的平滑密度分布曲线，高能名场面一目了然，支持在弹幕菜单中开关与切换曲线配色。",
   "author": "Erika",
   "category": "danmaku",
-  "permissions": ["player.overlay"],
+  "permissions": [
+    "player.overlay"
+  ],
   "icon": "icon.png",
   "iconId": "text.bubble",
+  "media": [
+    {
+      "src": "media/demo.gif",
+      "kind": "gif",
+      "caption": "画面底部实时呈现 150 段平滑弹幕密度波形，一眼定位全集高能峰值"
+    }
+  ],
   "main": "main.js",
   "priority": 50
 }

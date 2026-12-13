@@ -4,9 +4,9 @@
     {
       "id": "erika.auto_danmaku_offset",
       "name": "自动弹幕偏移",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "minHostVersion": "0.1.0",
-      "description": "打开视频时检测开头有没有网飞片头；有的话量出片头后的黑场在哪里结束，把弹幕延后到正片开始的时刻。",
+      "description": "打开视频时自动检测开头的网飞（Netflix）片头与片头后黑场结束时刻，将弹幕时间轴精准延后至正片开始位置，并在切换普通片源时自动恢复原偏移。",
       "author": "Erika",
       "category": "danmaku",
       "permissions": [
@@ -17,6 +17,13 @@
       ],
       "icon": "icon.png",
       "iconId": "gobackward.10",
+      "media": [
+        {
+          "src": "media/demo.gif",
+          "kind": "gif",
+          "caption": "自动识别网飞红字片头与黑场结束点，并将弹幕时间轴对齐至正片开场"
+        }
+      ],
       "main": "main.js",
       "priority": 40,
       "path": "plugins/erika.auto_danmaku_offset"
@@ -24,9 +31,9 @@
     {
       "id": "erika.danmaku_colors",
       "name": "更多弹幕颜色",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "minHostVersion": "0.1.0",
-      "description": "发送弹幕时，除了白、黑、黄、绿、红、蓝，再多出 NipaPlay 的其余九种颜色。",
+      "description": "在发送弹幕气泡中扩展 NipaPlay 的其余 9 种预设色（橙、橙黄、金黄、黄绿、青、天蓝、玫红、深灰、灰），让发弹幕配色更丰富。",
       "author": "Erika",
       "category": "danmaku",
       "permissions": [
@@ -34,6 +41,13 @@
       ],
       "icon": "icon.png",
       "iconId": "paintpalette",
+      "media": [
+        {
+          "src": "media/demo.gif",
+          "kind": "gif",
+          "caption": "在发送弹幕面板中实时点选扩展的 9 种弹幕颜色并发送"
+        }
+      ],
       "main": "main.js",
       "priority": 50,
       "path": "plugins/erika.danmaku_colors"
@@ -41,9 +55,9 @@
     {
       "id": "erika.danmaku_hex_color",
       "name": "十六进制弹幕颜色",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "minHostVersion": "0.1.0",
-      "description": "发送弹幕的气泡里多出一个输入框，可以直接填 #RRGGBB 形式的颜色。",
+      "description": "在发送弹幕气泡中新增十六进制色值输入框，支持直接键入任意 #RRGGBB 颜色发送个性化应援弹幕。",
       "author": "Erika",
       "category": "danmaku",
       "permissions": [
@@ -51,6 +65,13 @@
       ],
       "icon": "icon.png",
       "iconId": "paintpalette",
+      "media": [
+        {
+          "src": "media/demo.gif",
+          "kind": "gif",
+          "caption": "输入 #RRGGBB 十六进制色值并实时预览色块与发送自定义颜色弹幕"
+        }
+      ],
       "main": "main.js",
       "priority": 50,
       "path": "plugins/erika.danmaku_hex_color"
@@ -58,9 +79,9 @@
     {
       "id": "erika.download_quick_select",
       "name": "下载快速选择",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "minHostVersion": "0.1.0",
-      "description": "添加下载时列出以前下载过的文件夹，以及媒体库里名字和种子对得上的番剧所在的文件夹，点一下就下到那里。",
+      "description": "添加下载时自动列出历史下载目录与媒体库中名称匹配的番剧所在文件夹，一键选定目标路径，让新剧集直接归档到对应番剧目录。",
       "author": "Erika",
       "category": "tools",
       "permissions": [
@@ -68,6 +89,13 @@
       ],
       "icon": "icon.png",
       "iconId": "folder",
+      "media": [
+        {
+          "src": "media/demo.gif",
+          "kind": "gif",
+          "caption": "添加下载弹窗中根据种子名智能匹配媒体库番剧目录与历史目录并一键点选"
+        }
+      ],
       "main": "main.js",
       "priority": 50,
       "path": "plugins/erika.download_quick_select"
@@ -75,9 +103,9 @@
     {
       "id": "erika.episode_watched",
       "name": "手动标记已看",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "minHostVersion": "0.1.0",
-      "description": "番剧详情里每一集的右上角多一个按钮，点一下就把这一集标记为已看；登录了弹弹play 或 Bangumi 时同步到账号。",
+      "description": "在番剧详情页每张分集卡片右上角添加「标记已看」快捷按钮，一键更新观看状态，并自动同步至已登录的弹弹play 或 Bangumi 账号。",
       "author": "Erika",
       "category": "tools",
       "permissions": [
@@ -85,6 +113,13 @@
       ],
       "icon": "icon.png",
       "iconId": "checkmark",
+      "media": [
+        {
+          "src": "media/demo.gif",
+          "kind": "gif",
+          "caption": "在番剧分集列表右上角一键点击标记已看并同步至账号"
+        }
+      ],
       "main": "main.js",
       "priority": 50,
       "path": "plugins/erika.episode_watched"
@@ -92,9 +127,9 @@
     {
       "id": "erika.speed_range",
       "name": "倍速扩展",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "minHostVersion": "0.1.0",
-      "description": "让倍速播放更灵活：倍速菜单扩展到 0.25× 至 5×，可选每 0.25× 一档。",
+      "description": "将播放器倍速菜单扩展至 0.25× – 5.00×，并支持开启「更细的档位」按每 0.25× 一档精细调节播放速率。",
       "author": "Erika",
       "category": "tools",
       "permissions": [
@@ -102,6 +137,13 @@
       ],
       "icon": "icon.png",
       "iconId": "speedometer",
+      "media": [
+        {
+          "src": "media/demo.gif",
+          "kind": "gif",
+          "caption": "在扩展后的 0.25× – 5.00× 倍速菜单中按 0.25× 精细切换播放速度"
+        }
+      ],
       "main": "main.js",
       "priority": 50,
       "path": "plugins/erika.speed_range"
@@ -109,9 +151,9 @@
     {
       "id": "erika.spoiler_ai",
       "name": "AI 防剧透",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "minHostVersion": "0.1.0",
-      "description": "弹幕载入后，把弹幕文本交给你配置的 AI 服务（OpenAI 兼容接口或 Google Gemini），识别并屏蔽疑似剧透的弹幕。被分析的弹幕会发到你填写的服务商。",
+      "description": "弹幕载入后调用你配置的 AI 服务（OpenAI 兼容接口或 Google Gemini），自动识别并精确屏蔽疑似剧透弹幕，放心开弹幕追番。",
       "author": "Erika",
       "category": "danmaku",
       "permissions": [
@@ -121,6 +163,13 @@
       ],
       "icon": "icon.png",
       "iconId": "eye.slash",
+      "media": [
+        {
+          "src": "media/demo.gif",
+          "kind": "gif",
+          "caption": "AI 自动识别弹幕流中的疑似剧透内容并将其屏蔽淡出"
+        }
+      ],
       "main": "main.js",
       "priority": 60,
       "path": "plugins/erika.spoiler_ai"
@@ -128,9 +177,9 @@
     {
       "id": "erika.progress_strip",
       "name": "底部进度条",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "minHostVersion": "0.1.0",
-      "description": "在画面最下面显示一条细线，长度就是播放进度，收起控制栏时也看得出播到了哪里。",
+      "description": "在播放画面最底部绘制一条 2pt 极细进度线，收起控制栏沉浸看番时也能一眼掌握当前播放进度，支持在弹幕菜单中自定义颜色。",
       "author": "Erika",
       "category": "appearance",
       "permissions": [
@@ -138,6 +187,13 @@
       ],
       "icon": "icon.png",
       "iconId": "slider.horizontal.3",
+      "media": [
+        {
+          "src": "media/demo.gif",
+          "kind": "gif",
+          "caption": "无控制栏沉浸画面底部显示极细进度条，并支持切换红/橙/绿/强调色"
+        }
+      ],
       "main": "main.js",
       "priority": 50,
       "path": "plugins/erika.progress_strip"
@@ -145,9 +201,9 @@
     {
       "id": "erika.danmaku_density",
       "name": "弹幕密度图",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "minHostVersion": "0.1.0",
-      "description": "在画面最下面画出整集弹幕的疏密，一眼看出哪里最热闹。",
+      "description": "在播放画面最底部绘制整集弹幕的平滑密度分布曲线，高能名场面一目了然，支持在弹幕菜单中开关与切换曲线配色。",
       "author": "Erika",
       "category": "danmaku",
       "permissions": [
@@ -155,6 +211,13 @@
       ],
       "icon": "icon.png",
       "iconId": "text.bubble",
+      "media": [
+        {
+          "src": "media/demo.gif",
+          "kind": "gif",
+          "caption": "画面底部实时呈现 150 段平滑弹幕密度波形，一眼定位全集高能峰值"
+        }
+      ],
       "main": "main.js",
       "priority": 50,
       "path": "plugins/erika.danmaku_density"
@@ -162,14 +225,21 @@
     {
       "id": "erika.hover_glow",
       "name": "悬浮光晕",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "minHostVersion": "0.1.2",
-      "description": "鼠标或手指移过番剧详情页封面与分集剧照时，在画面上叠加跟随指针移动的柔和光晕。",
+      "description": "鼠标或手指经过番剧详情页封面与分集剧照卡片时，在画面上叠加跟随指针实时移动的柔和光晕，提升界面交互质感。",
       "author": "Erika",
       "category": "appearance",
       "permissions": [],
       "icon": "icon.png",
       "iconId": "sparkles",
+      "media": [
+        {
+          "src": "media/demo.gif",
+          "kind": "gif",
+          "caption": "指针滑过番剧封面与分集剧照卡片时叠加跟随移动的柔和光晕"
+        }
+      ],
       "main": "main.js",
       "priority": 50,
       "path": "plugins/erika.hover_glow"
@@ -177,9 +247,9 @@
     {
       "id": "erika.crt_filter",
       "name": "CRT 滤镜",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "minHostVersion": "0.1.3",
-      "description": "移植自 NipaPlay 的 CRT 显像管滤镜，提供轻度、标准、高级三档扫描线、曲面畸变、三色荧光点阵与暗角效果，同时作用于视频画面、字幕与弹幕。",
+      "description": "移植自 NipaPlay 的复古 CRT 显像管着色器滤镜，提供轻度、标准、高级三档扫描线、曲面畸变、RGB 磷光点阵与暗角，同时作用于视频、字幕与弹幕。",
       "author": "Erika",
       "category": "picture",
       "permissions": [
@@ -187,6 +257,18 @@
       ],
       "icon": "icon.png",
       "iconId": "tv",
+      "media": [
+        {
+          "src": "media/demo.gif",
+          "kind": "gif",
+          "caption": "原画面与 CRT 轻度 / 标准 / 高级三档滤镜实时分割对比（视频、字幕与弹幕统一生效）"
+        },
+        {
+          "src": "media/modes.png",
+          "kind": "image",
+          "caption": "CRT 轻度、标准、高级三档扫描线、曲面畸变与 RGB 磷光点阵像素级细节对比"
+        }
+      ],
       "priority": 50,
       "filters": [
         {
@@ -213,9 +295,9 @@
     {
       "id": "erika.cas_sharpen",
       "name": "CAS 对比度锐化",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "minHostVersion": "0.1.3",
-      "description": "自适应对比度锐化（Contrast Adaptive Sharpening）后处理滤镜，根据局部对比度自动抑制边缘过冲与噪点放大，提升动画线条与实拍细节。",
+      "description": "单通道对比度自适应锐化（CAS）后处理着色器，依据局部反差智能调节锐化权重，显著增强动画线条与画面细节且抑制白边过冲与噪点放大。",
       "author": "Erika",
       "category": "picture",
       "permissions": [
@@ -223,6 +305,13 @@
       ],
       "icon": "icon.png",
       "iconId": "sparkles",
+      "media": [
+        {
+          "src": "media/demo.gif",
+          "kind": "gif",
+          "caption": "原画面与 CAS 对比度自适应锐化滑动对比及 2.5× 线条细节局部放大"
+        }
+      ],
       "priority": 50,
       "filters": [
         {
@@ -236,9 +325,9 @@
     {
       "id": "erika.fsrcnnx",
       "name": "FSRCNNX 超分",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "minHostVersion": "0.1.3",
-      "description": "经典的 FSRCNNX 2× 神经网络亮度超分辨率模型包（8-0-4-1 均衡版与 16-0-4-1 高质量版），兼顾实拍影视与动画片源，由 liberika 神经网络管线原生加速执行。",
+      "description": "经典 FSRCNNX 2× 神经网络亮度超分辨率模型包，内置 8-0-4-1 均衡版与 16-0-4-1 高质量版，兼顾动画与实拍片源，由 liberika 原生 GPU 管线加速执行。",
       "author": "igv / Erika",
       "category": "picture",
       "permissions": [
@@ -246,6 +335,13 @@
       ],
       "icon": "icon.png",
       "iconId": "film",
+      "media": [
+        {
+          "src": "media/demo.gif",
+          "kind": "gif",
+          "caption": "低清双线性放大与 FSRCNNX 2× 神经网络超分滑动对比及 3× 局部边缘放大"
+        }
+      ],
       "priority": 50,
       "upscalers": [
         {
@@ -262,6 +358,71 @@
         }
       ],
       "path": "plugins/erika.fsrcnnx"
+    },
+    {
+      "id": "erika.mikan_dmhy",
+      "name": "蜜柑计划 & 动漫花园",
+      "version": "1.0.0",
+      "minHostVersion": "0.1.5",
+      "description": "在下载器「添加任务」弹窗中聚合搜索蜜柑计划与动漫花园番剧磁力资源，并向内置 AI 助手开放番剧检索与一键添加下载工具。",
+      "author": "Erika",
+      "category": "tools",
+      "permissions": [
+        "network",
+        "storage",
+        "ui.dialog",
+        "cli:downloads.open_add",
+        "cli:downloads.read_link",
+        "cli:downloads.add"
+      ],
+      "icon": "icon.png",
+      "iconId": "magnifyingglass",
+      "media": [
+        {
+          "src": "media/demo.gif",
+          "kind": "gif",
+          "caption": "在下载器「添加任务」弹窗中一键搜索蜜柑计划与动漫花园资源并添加下载"
+        },
+        {
+          "src": "media/ai_flow.png",
+          "kind": "image",
+          "caption": "由 Erika 内置 AI 助手自动检索字幕组片源并调用下载器添加任务"
+        }
+      ],
+      "main": "main.js",
+      "priority": 50,
+      "path": "plugins/erika.mikan_dmhy"
+    },
+    {
+      "id": "erika.lan_assistant",
+      "name": "局域网助手互联",
+      "version": "1.0.0",
+      "minHostVersion": "0.1.5",
+      "description": "基于 Bern 原生跨设备 Agent 协议，支持同局域网多台 Erika 助手手动配对认证与授权，让一台电脑的助手完整操作另一台电脑的助手（如 Mac 找番并远程下到 PC）。",
+      "author": "Erika",
+      "category": "tools",
+      "permissions": [
+        "agent.peers",
+        "storage",
+        "ui.dialog"
+      ],
+      "icon": "icon.png",
+      "iconId": "sparkles",
+      "media": [
+        {
+          "src": "media/demo.gif",
+          "kind": "gif",
+          "caption": "Mac 上的 Erika 助手找到番剧资源后，经局域网安全认证委派给 PC 上的 Erika 助手执行下载"
+        },
+        {
+          "src": "media/pairing.png",
+          "kind": "image",
+          "caption": "手动配置本机端口、访问密钥、授权模式与远端设备配对"
+        }
+      ],
+      "main": "main.js",
+      "priority": 50,
+      "path": "plugins/erika.lan_assistant"
     }
   ]
 }

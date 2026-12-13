@@ -1,0 +1,33 @@
+{
+  "id": "erika.mikan_dmhy",
+  "name": "蜜柑计划 & 动漫花园",
+  "version": "1.0.0",
+  "minHostVersion": "0.1.5",
+  "description": "在下载器「添加任务」弹窗中聚合搜索蜜柑计划与动漫花园番剧磁力资源，并向内置 AI 助手开放番剧检索与一键添加下载工具。",
+  "author": "Erika",
+  "category": "tools",
+  "permissions": [
+    "network",
+    "storage",
+    "ui.dialog",
+    "cli:downloads.open_add",
+    "cli:downloads.read_link",
+    "cli:downloads.add"
+  ],
+  "icon": "icon.png",
+  "iconId": "magnifyingglass",
+  "media": [
+    {
+      "src": "media/demo.gif",
+      "kind": "gif",
+      "caption": "在下载器「添加任务」弹窗中一键搜索蜜柑计划与动漫花园资源并添加下载"
+    },
+    {
+      "src": "media/ai_flow.png",
+      "kind": "image",
+      "caption": "由 Erika 内置 AI 助手自动检索字幕组片源并调用下载器添加任务"
+    }
+  ],
+  "main": "main.js",
+  "priority": 50
+}

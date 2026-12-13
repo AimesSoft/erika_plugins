@@ -1,14 +1,23 @@
 {
   "id": "erika.speed_range",
   "name": "倍速扩展",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minHostVersion": "0.1.0",
-  "description": "让倍速播放更灵活：倍速菜单扩展到 0.25× 至 5×，可选每 0.25× 一档。",
+  "description": "将播放器倍速菜单扩展至 0.25× – 5.00×，并支持开启「更细的档位」按每 0.25× 一档精细调节播放速率。",
   "author": "Erika",
   "category": "tools",
-  "permissions": ["player.control"],
+  "permissions": [
+    "player.control"
+  ],
   "icon": "icon.png",
   "iconId": "speedometer",
+  "media": [
+    {
+      "src": "media/demo.gif",
+      "kind": "gif",
+      "caption": "在扩展后的 0.25× – 5.00× 倍速菜单中按 0.25× 精细切换播放速度"
+    }
+  ],
   "main": "main.js",
   "priority": 50
 }

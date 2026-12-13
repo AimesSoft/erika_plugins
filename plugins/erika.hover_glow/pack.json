@@ -1,14 +1,21 @@
 {
   "id": "erika.hover_glow",
   "name": "悬浮光晕",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minHostVersion": "0.1.2",
-  "description": "鼠标或手指移过番剧详情页封面与分集剧照时，在画面上叠加跟随指针移动的柔和光晕。",
+  "description": "鼠标或手指经过番剧详情页封面与分集剧照卡片时，在画面上叠加跟随指针实时移动的柔和光晕，提升界面交互质感。",
   "author": "Erika",
   "category": "appearance",
   "permissions": [],
   "icon": "icon.png",
   "iconId": "sparkles",
+  "media": [
+    {
+      "src": "media/demo.gif",
+      "kind": "gif",
+      "caption": "指针滑过番剧封面与分集剧照卡片时叠加跟随移动的柔和光晕"
+    }
+  ],
   "main": "main.js",
   "priority": 50
 }

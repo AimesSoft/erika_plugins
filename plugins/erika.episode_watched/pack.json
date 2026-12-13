@@ -1,14 +1,23 @@
 {
   "id": "erika.episode_watched",
   "name": "手动标记已看",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minHostVersion": "0.1.0",
-  "description": "番剧详情里每一集的右上角多一个按钮，点一下就把这一集标记为已看；登录了弹弹play 或 Bangumi 时同步到账号。",
+  "description": "在番剧详情页每张分集卡片右上角添加「标记已看」快捷按钮，一键更新观看状态，并自动同步至已登录的弹弹play 或 Bangumi 账号。",
   "author": "Erika",
   "category": "tools",
-  "permissions": ["library.write"],
+  "permissions": [
+    "library.write"
+  ],
   "icon": "icon.png",
   "iconId": "checkmark",
+  "media": [
+    {
+      "src": "media/demo.gif",
+      "kind": "gif",
+      "caption": "在番剧分集列表右上角一键点击标记已看并同步至账号"
+    }
+  ],
   "main": "main.js",
   "priority": 50
 }

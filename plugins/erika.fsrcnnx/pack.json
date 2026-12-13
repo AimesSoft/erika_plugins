@@ -1,9 +1,9 @@
 {
   "id": "erika.fsrcnnx",
   "name": "FSRCNNX 超分",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minHostVersion": "0.1.3",
-  "description": "经典的 FSRCNNX 2× 神经网络亮度超分辨率模型包（8-0-4-1 均衡版与 16-0-4-1 高质量版），兼顾实拍影视与动画片源，由 liberika 神经网络管线原生加速执行。",
+  "description": "经典 FSRCNNX 2× 神经网络亮度超分辨率模型包，内置 8-0-4-1 均衡版与 16-0-4-1 高质量版，兼顾动画与实拍片源，由 liberika 原生 GPU 管线加速执行。",
   "author": "igv / Erika",
   "category": "picture",
   "permissions": [
@@ -11,6 +11,13 @@
   ],
   "icon": "icon.png",
   "iconId": "film",
+  "media": [
+    {
+      "src": "media/demo.gif",
+      "kind": "gif",
+      "caption": "低清双线性放大与 FSRCNNX 2× 神经网络超分滑动对比及 3× 局部边缘放大"
+    }
+  ],
   "priority": 50,
   "upscalers": [
     {
