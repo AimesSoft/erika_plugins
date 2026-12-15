@@ -15,7 +15,12 @@
     {
       "src": "media/demo.gif",
       "kind": "gif",
-      "caption": "低清双线性放大与 FSRCNNX 2× 神经网络超分滑动对比及 3× 局部边缘放大"
+      "caption": "480p 片源实机在「超分辨率」菜单中切换 FSRCNNX 8-0-4-1 与 16-0-4-1 神经网络超分"
+    },
+    {
+      "src": "media/preview.png",
+      "kind": "image",
+      "caption": "实机开启 FSRCNNX 16-0-4-1 高质量 GPU 神经网络超分及实时计算耗时截图"
     }
   ],
   "priority": 50,

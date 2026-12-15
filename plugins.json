@@ -21,7 +21,12 @@
         {
           "src": "media/demo.gif",
           "kind": "gif",
-          "caption": "自动识别网飞红字片头与黑场结束点，并将弹幕时间轴对齐至正片开场"
+          "caption": "实机打开网飞片源自动识别片头并弹出偏移提示，弹幕面板实时同步延后 11.1 秒"
+        },
+        {
+          "src": "media/offset_applied.png",
+          "kind": "image",
+          "caption": "网飞片头实机触发原生「自动弹幕偏移」提示条截图"
         }
       ],
       "main": "main.js",
@@ -46,7 +51,7 @@
         {
           "src": "media/demo.gif",
           "kind": "gif",
-          "caption": "在发送弹幕面板中实时点选扩展的 9 种弹幕颜色并发送"
+          "caption": "播放中打开发弹幕浮窗，实时点选扩展的 9 种预设弹幕颜色"
         }
       ],
       "main": "main.js",
@@ -71,7 +76,7 @@
         {
           "src": "media/demo.gif",
           "kind": "gif",
-          "caption": "输入 #RRGGBB 十六进制色值并实时预览色块与发送自定义颜色弹幕"
+          "caption": "播放中打开发弹幕浮窗，输入任意 #RRGGBB 十六进制色值并回车确认"
         }
       ],
       "main": "main.js",
@@ -173,7 +178,12 @@
         {
           "src": "media/demo.gif",
           "kind": "gif",
-          "caption": "AI 自动识别弹幕流中的疑似剧透内容并将其屏蔽淡出"
+          "caption": "AI 实时识别挂载弹幕中的疑似剧透内容，弹出提示并自动屏蔽剧透弹幕"
+        },
+        {
+          "src": "media/toast.png",
+          "kind": "image",
+          "caption": "AI 防剧透实机触发「已屏蔽疑似剧透弹幕」原生提示截图"
         }
       ],
       "main": "main.js",
@@ -198,7 +208,12 @@
         {
           "src": "media/demo.gif",
           "kind": "gif",
-          "caption": "无控制栏沉浸画面底部显示极细进度条，并支持切换红/橙/绿/强调色"
+          "caption": "沉浸播放底部显示 2pt 极细进度条，并在播放设置中实时切换红 / 橙 / 绿 / 强调色"
+        },
+        {
+          "src": "media/preview.png",
+          "kind": "image",
+          "caption": "收起控制栏后播放画面底部 2pt 极细进度条实机截图"
         }
       ],
       "main": "main.js",
@@ -223,7 +238,12 @@
         {
           "src": "media/demo.gif",
           "kind": "gif",
-          "caption": "画面底部实时呈现 150 段平滑弹幕密度波形，一眼定位全集高能峰值"
+          "caption": "沉浸播放底部呈现平滑弹幕密度波形，并在播放设置中实时切换波形配色"
+        },
+        {
+          "src": "media/preview.png",
+          "kind": "image",
+          "caption": "收起控制栏后播放画面底部实机弹幕密度分布曲线截图"
         }
       ],
       "main": "main.js",
@@ -246,7 +266,7 @@
         {
           "src": "media/demo.gif",
           "kind": "gif",
-          "caption": "指针滑过番剧封面与分集剧照卡片时叠加跟随移动的柔和光晕"
+          "caption": "指针滑过番剧详情页封面与分集剧照卡片时叠加跟随移动的柔和径向光晕"
         }
       ],
       "main": "main.js",
@@ -271,12 +291,12 @@
         {
           "src": "media/demo.gif",
           "kind": "gif",
-          "caption": "原画面与 CRT 轻度 / 标准 / 高级三档滤镜实时分割对比（视频、字幕与弹幕统一生效）"
+          "caption": "播放器画面滤镜菜单实机切换 CRT 轻度 / 标准 / 高级三档（视频、字幕与弹幕统一生效）"
         },
         {
           "src": "media/modes.png",
           "kind": "image",
-          "caption": "CRT 轻度、标准、高级三档扫描线、曲面畸变与 RGB 磷光点阵像素级细节对比"
+          "caption": "开启 CRT 高级滤镜后的扫描线、曲面畸变与 RGB 磷光点阵实机截图"
         }
       ],
       "priority": 50,
@@ -320,7 +340,12 @@
         {
           "src": "media/demo.gif",
           "kind": "gif",
-          "caption": "原画面与 CAS 对比度自适应锐化滑动对比及 2.5× 线条细节局部放大"
+          "caption": "在播放设置「画面滤镜」中实机开关切换 CAS 对比度自适应锐化"
+        },
+        {
+          "src": "media/preview.png",
+          "kind": "image",
+          "caption": "播放设置开启 CAS 对比度自适应锐化后的实机画面截图"
         }
       ],
       "priority": 50,
@@ -351,7 +376,12 @@
         {
           "src": "media/demo.gif",
           "kind": "gif",
-          "caption": "低清双线性放大与 FSRCNNX 2× 神经网络超分滑动对比及 3× 局部边缘放大"
+          "caption": "480p 片源实机在「超分辨率」菜单中切换 FSRCNNX 8-0-4-1 与 16-0-4-1 神经网络超分"
+        },
+        {
+          "src": "media/preview.png",
+          "kind": "image",
+          "caption": "实机开启 FSRCNNX 16-0-4-1 高质量 GPU 神经网络超分及实时计算耗时截图"
         }
       ],
       "priority": 50,
@@ -394,7 +424,7 @@
         {
           "src": "media/demo.gif",
           "kind": "gif",
-          "caption": "在下载器「添加任务」弹窗中一键搜索蜜柑计划与动漫花园资源并添加下载"
+          "caption": "在下载器「搜索资源」中实机切换蜜柑计划与动漫花园搜索番剧并跳转添加任务"
         },
         {
           "src": "media/ai_flow.png",
@@ -426,7 +456,7 @@
         {
           "src": "media/demo.gif",
           "kind": "gif",
-          "caption": "Mac 上的 Erika 助手找到番剧资源后，经局域网安全认证委派给 PC 上的 Erika 助手执行下载"
+          "caption": "实机在插件设置中浏览本机局域网服务配置与远端 Erika 设备配对表单"
         },
         {
           "src": "media/pairing.png",

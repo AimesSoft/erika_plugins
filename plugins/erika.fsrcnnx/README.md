@@ -2,7 +2,9 @@
 
 打包自 [igv/FSRCNN-TensorFlow](https://github.com/igv/FSRCNN-TensorFlow) v1.1 的经典 2× 卷积神经网络亮度超分辨率着色器模型包。启用后在播放器「画质增强 › 超分辨率」中新增 **FSRCNNX** 分组，由 liberika 原生神经网络着色器管线直接编译加速，显著改善 720p / 1080p 低码率或旧片源在高分屏上的边缘清晰度。
 
-![低清双线性放大与 FSRCNNX 2× 神经网络超分辨率局部放大对比演示](media/demo.gif)
+![480p 片源实机在「超分辨率」菜单中切换 FSRCNNX 8-0-4-1 与 16-0-4-1 神经网络超分](media/demo.gif)
+
+![实机开启 FSRCNNX 16-0-4-1 高质量 GPU 神经网络超分及实时计算耗时截图](media/preview.png)
 
 ## 核心功能与内置模型
 
