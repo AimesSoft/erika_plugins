@@ -17,5 +17,6 @@
     }
   ],
   "main": "main.js",
-  "priority": 50
+  "priority": 50,
+  "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/erika.hover_glow"
 }

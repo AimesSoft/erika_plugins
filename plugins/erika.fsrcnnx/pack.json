@@ -32,5 +32,6 @@
       "group": "FSRCNNX",
       "file": "shaders/FSRCNNX_x2_16-0-4-1.glsl"
     }
-  ]
+  ],
+  "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/erika.fsrcnnx"
 }

@@ -26,7 +26,8 @@
       ],
       "main": "main.js",
       "priority": 40,
-      "path": "plugins/erika.auto_danmaku_offset"
+      "path": "plugins/erika.auto_danmaku_offset",
+      "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/erika.auto_danmaku_offset"
     },
     {
       "id": "erika.danmaku_colors",
@@ -50,7 +51,8 @@
       ],
       "main": "main.js",
       "priority": 50,
-      "path": "plugins/erika.danmaku_colors"
+      "path": "plugins/erika.danmaku_colors",
+      "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/erika.danmaku_colors"
     },
     {
       "id": "erika.danmaku_hex_color",
@@ -74,7 +76,8 @@
       ],
       "main": "main.js",
       "priority": 50,
-      "path": "plugins/erika.danmaku_hex_color"
+      "path": "plugins/erika.danmaku_hex_color",
+      "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/erika.danmaku_hex_color"
     },
     {
       "id": "erika.download_quick_select",
@@ -98,7 +101,8 @@
       ],
       "main": "main.js",
       "priority": 50,
-      "path": "plugins/erika.download_quick_select"
+      "path": "plugins/erika.download_quick_select",
+      "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/erika.download_quick_select"
     },
     {
       "id": "erika.episode_watched",
@@ -122,7 +126,8 @@
       ],
       "main": "main.js",
       "priority": 50,
-      "path": "plugins/erika.episode_watched"
+      "path": "plugins/erika.episode_watched",
+      "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/erika.episode_watched"
     },
     {
       "id": "erika.speed_range",
@@ -146,7 +151,8 @@
       ],
       "main": "main.js",
       "priority": 50,
-      "path": "plugins/erika.speed_range"
+      "path": "plugins/erika.speed_range",
+      "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/erika.speed_range"
     },
     {
       "id": "erika.spoiler_ai",
@@ -172,7 +178,8 @@
       ],
       "main": "main.js",
       "priority": 60,
-      "path": "plugins/erika.spoiler_ai"
+      "path": "plugins/erika.spoiler_ai",
+      "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/erika.spoiler_ai"
     },
     {
       "id": "erika.progress_strip",
@@ -196,7 +203,8 @@
       ],
       "main": "main.js",
       "priority": 50,
-      "path": "plugins/erika.progress_strip"
+      "path": "plugins/erika.progress_strip",
+      "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/erika.progress_strip"
     },
     {
       "id": "erika.danmaku_density",
@@ -220,7 +228,8 @@
       ],
       "main": "main.js",
       "priority": 50,
-      "path": "plugins/erika.danmaku_density"
+      "path": "plugins/erika.danmaku_density",
+      "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/erika.danmaku_density"
     },
     {
       "id": "erika.hover_glow",
@@ -242,7 +251,8 @@
       ],
       "main": "main.js",
       "priority": 50,
-      "path": "plugins/erika.hover_glow"
+      "path": "plugins/erika.hover_glow",
+      "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/erika.hover_glow"
     },
     {
       "id": "erika.crt_filter",
@@ -290,7 +300,8 @@
           "file": "shaders/crt_high.glsl"
         }
       ],
-      "path": "plugins/erika.crt_filter"
+      "path": "plugins/erika.crt_filter",
+      "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/erika.crt_filter"
     },
     {
       "id": "erika.cas_sharpen",
@@ -320,7 +331,8 @@
           "file": "shaders/cas_sharpen.glsl"
         }
       ],
-      "path": "plugins/erika.cas_sharpen"
+      "path": "plugins/erika.cas_sharpen",
+      "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/erika.cas_sharpen"
     },
     {
       "id": "erika.fsrcnnx",
@@ -357,7 +369,8 @@
           "file": "shaders/FSRCNNX_x2_16-0-4-1.glsl"
         }
       ],
-      "path": "plugins/erika.fsrcnnx"
+      "path": "plugins/erika.fsrcnnx",
+      "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/erika.fsrcnnx"
     },
     {
       "id": "erika.mikan_dmhy",
@@ -391,7 +404,8 @@
       ],
       "main": "main.js",
       "priority": 50,
-      "path": "plugins/erika.mikan_dmhy"
+      "path": "plugins/erika.mikan_dmhy",
+      "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/erika.mikan_dmhy"
     },
     {
       "id": "erika.lan_assistant",
@@ -422,7 +436,8 @@
       ],
       "main": "main.js",
       "priority": 50,
-      "path": "plugins/erika.lan_assistant"
+      "path": "plugins/erika.lan_assistant",
+      "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/erika.lan_assistant"
     }
   ]
 }

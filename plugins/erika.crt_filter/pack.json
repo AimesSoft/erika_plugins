@@ -43,5 +43,6 @@
       "group": "CRT 滤镜",
       "file": "shaders/crt_high.glsl"
     }
-  ]
+  ],
+  "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/erika.crt_filter"
 }

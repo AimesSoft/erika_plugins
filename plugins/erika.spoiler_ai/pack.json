@@ -21,5 +21,6 @@
     }
   ],
   "main": "main.js",
-  "priority": 60
+  "priority": 60,
+  "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/erika.spoiler_ai"
 }

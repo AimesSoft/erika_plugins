@@ -25,5 +25,6 @@
       "name": "CAS 对比度锐化",
       "file": "shaders/cas_sharpen.glsl"
     }
-  ]
+  ],
+  "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/erika.cas_sharpen"
 }
