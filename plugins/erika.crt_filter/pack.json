@@ -15,12 +15,12 @@
     {
       "src": "media/demo.gif",
       "kind": "gif",
-      "caption": "原画面与 CRT 轻度 / 标准 / 高级三档滤镜实时分割对比（视频、字幕与弹幕统一生效）"
+      "caption": "播放器画面滤镜菜单实机切换 CRT 轻度 / 标准 / 高级三档（视频、字幕与弹幕统一生效）"
     },
     {
       "src": "media/modes.png",
       "kind": "image",
-      "caption": "CRT 轻度、标准、高级三档扫描线、曲面畸变与 RGB 磷光点阵像素级细节对比"
+      "caption": "开启 CRT 高级滤镜后的扫描线、曲面畸变与 RGB 磷光点阵实机截图"
     }
   ],
   "priority": 50,
