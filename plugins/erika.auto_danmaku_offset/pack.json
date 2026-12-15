@@ -18,7 +18,12 @@
     {
       "src": "media/demo.gif",
       "kind": "gif",
-      "caption": "自动识别网飞红字片头与黑场结束点，并将弹幕时间轴对齐至正片开场"
+      "caption": "实机打开网飞片源自动识别片头并弹出偏移提示，弹幕面板实时同步延后 11.1 秒"
+    },
+    {
+      "src": "media/offset_applied.png",
+      "kind": "image",
+      "caption": "网飞片头实机触发原生「自动弹幕偏移」提示条截图"
     }
   ],
   "main": "main.js",

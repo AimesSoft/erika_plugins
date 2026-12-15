@@ -15,7 +15,7 @@
     {
       "src": "media/demo.gif",
       "kind": "gif",
-      "caption": "在发送弹幕面板中实时点选扩展的 9 种弹幕颜色并发送"
+      "caption": "播放中打开发弹幕浮窗，实时点选扩展的 9 种预设弹幕颜色"
     }
   ],
   "main": "main.js",
