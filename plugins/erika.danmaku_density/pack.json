@@ -15,7 +15,12 @@
     {
       "src": "media/demo.gif",
       "kind": "gif",
-      "caption": "画面底部实时呈现 150 段平滑弹幕密度波形，一眼定位全集高能峰值"
+      "caption": "沉浸播放底部呈现平滑弹幕密度波形，并在播放设置中实时切换波形配色"
+    },
+    {
+      "src": "media/preview.png",
+      "kind": "image",
+      "caption": "收起控制栏后播放画面底部实机弹幕密度分布曲线截图"
     }
   ],
   "main": "main.js",
