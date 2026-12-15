@@ -15,7 +15,7 @@
     {
       "src": "media/demo.gif",
       "kind": "gif",
-      "caption": "输入 #RRGGBB 十六进制色值并实时预览色块与发送自定义颜色弹幕"
+      "caption": "播放中打开发弹幕浮窗，输入任意 #RRGGBB 十六进制色值并回车确认"
     }
   ],
   "main": "main.js",

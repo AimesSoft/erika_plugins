@@ -17,7 +17,12 @@
     {
       "src": "media/demo.gif",
       "kind": "gif",
-      "caption": "AI 自动识别弹幕流中的疑似剧透内容并将其屏蔽淡出"
+      "caption": "AI 实时识别挂载弹幕中的疑似剧透内容，弹出提示并自动屏蔽剧透弹幕"
+    },
+    {
+      "src": "media/toast.png",
+      "kind": "image",
+      "caption": "AI 防剧透实机触发「已屏蔽疑似剧透弹幕」原生提示截图"
     }
   ],
   "main": "main.js",
