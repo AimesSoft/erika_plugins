@@ -15,7 +15,12 @@
     {
       "src": "media/demo.gif",
       "kind": "gif",
-      "caption": "原画面与 CAS 对比度自适应锐化滑动对比及 2.5× 线条细节局部放大"
+      "caption": "在播放设置「画面滤镜」中实机开关切换 CAS 对比度自适应锐化"
+    },
+    {
+      "src": "media/preview.png",
+      "kind": "image",
+      "caption": "播放设置开启 CAS 对比度自适应锐化后的实机画面截图"
     }
   ],
   "priority": 50,

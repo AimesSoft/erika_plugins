@@ -17,7 +17,7 @@
     {
       "src": "media/demo.gif",
       "kind": "gif",
-      "caption": "Mac 上的 Erika 助手找到番剧资源后，经局域网安全认证委派给 PC 上的 Erika 助手执行下载"
+      "caption": "实机在插件设置中浏览本机局域网服务配置与远端 Erika 设备配对表单"
     },
     {
       "src": "media/pairing.png",
