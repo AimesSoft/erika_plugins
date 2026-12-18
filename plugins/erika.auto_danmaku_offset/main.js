@@ -3,7 +3,7 @@
 // 后找到黑场结束、正片开始的时刻，把弹幕延后这么多。
 
 var pluginUIEntries = [
-  { id: 'notify', title: '偏移时提示', enabled: true },
+  { id: 'notify', placement: 'settings.danmaku', title: '偏移时提示', enabled: true },
 ];
 
 // How much of each video to measure: what Netflix puts before the episode

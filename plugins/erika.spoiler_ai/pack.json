@@ -1,7 +1,7 @@
 {
   "id": "erika.spoiler_ai",
   "name": "AI 防剧透",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "minHostVersion": "0.1.0",
   "description": "弹幕载入后调用你配置的 AI 服务（OpenAI 兼容接口或 Google Gemini），自动识别并精确屏蔽疑似剧透弹幕，放心开弹幕追番。",
   "author": "Erika",

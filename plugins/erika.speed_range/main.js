@@ -4,8 +4,9 @@ var COMMON = [0.25, 0.5, 0.75, 1, 1.25, 1.5, 1.75, 2, 2.5, 3, 4, 5];
 var pluginUIEntries = [
   {
     id: 'fine',
+    placement: 'settings.player',
     title: '更细的档位',
-    description: '在 0.25× 到 5× 之间每 0.25× 一档；关掉时只加常用的几档。',
+    description: '0.25× 至 5× 间每 0.25× 一档；关闭时仅保留常用档位',
     enabled: false,
   },
 ];

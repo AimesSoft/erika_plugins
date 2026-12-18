@@ -1,7 +1,7 @@
 {
   "id": "erika.speed_range",
   "name": "倍速扩展",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "minHostVersion": "0.1.0",
   "description": "将播放器倍速菜单扩展至 0.25× – 5.00×，并支持开启「更细的档位」按每 0.25× 一档精细调节播放速率。",
   "author": "Erika",

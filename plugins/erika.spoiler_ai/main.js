@@ -6,19 +6,65 @@ var MAX_TEXTS = 1200;
 var MAX_PROMPT = 24000;
 
 var pluginUIEntries = [
-  { id: 'enabled', title: '启用防剧透', description: '先填好下面的接口并测试，再打开。', enabled: false },
+  {
+    id: 'enabled',
+    placement: 'settings.danmaku',
+    title: '启用防剧透',
+    description: '先配置下方接口并测试后再开启',
+    enabled: false,
+  },
   {
     id: 'format',
+    placement: 'settings.danmaku',
     title: '接口格式',
-    description: 'openai：OpenAI 兼容接口，地址通常以 /v1/chat/completions 结尾；gemini：Google Gemini，地址可以只填到 /v1beta/models。',
-    textSetting: { hintText: 'openai', default: 'openai' },
+    description: 'OpenAI 兼容地址通常以 /v1/chat/completions 结尾；Gemini 可填至 /v1beta/models',
+    selectSetting: {
+      default: 'openai',
+      options: [
+        { value: 'openai', label: 'OpenAI 兼容' },
+        { value: 'gemini', label: 'Gemini' },
+      ],
+    },
   },
-  { id: 'url', title: 'API 地址', textSetting: { hintText: 'https://api.openai.com/v1/chat/completions', default: '' } },
-  { id: 'key', title: 'API 密钥', description: '只保存在 Erika 里，不要写进截图或公开的问题。', textSetting: { hintText: 'sk-…', default: '' } },
-  { id: 'model', title: '模型', textSetting: { hintText: 'gpt-5', default: 'gpt-5' } },
-  { id: 'temperature', title: '温度', description: '0 到 2。', textSetting: { hintText: '0.5', default: '0.5' } },
-  { id: 'debug', title: '调试打印', description: '把 AI 的原始回答和命中的弹幕写进日志；排查完请关掉。', enabled: false },
-  { id: 'test', title: '测试接口', description: '用三条示例弹幕请求一次，看接口能不能用、返回了什么。' },
+  {
+    id: 'url',
+    placement: 'settings.danmaku',
+    title: 'API 地址',
+    textSetting: { hintText: 'https://api.openai.com/v1/chat/completions', default: '' },
+  },
+  {
+    id: 'key',
+    placement: 'settings.danmaku',
+    title: 'API 密钥',
+    description: '仅保存在本机',
+    textSetting: { hintText: 'sk-…', default: '', secret: true },
+  },
+  {
+    id: 'model',
+    placement: 'settings.danmaku',
+    title: '模型',
+    textSetting: { hintText: 'gpt-5', default: 'gpt-5' },
+  },
+  {
+    id: 'temperature',
+    placement: 'settings.danmaku',
+    title: '温度',
+    description: '0 至 2',
+    textSetting: { hintText: '0.5', default: '0.5' },
+  },
+  {
+    id: 'debug',
+    placement: 'settings.danmaku',
+    title: '调试打印',
+    description: '将 AI 原始回答与命中弹幕写入日志',
+    enabled: false,
+  },
+  {
+    id: 'test',
+    placement: 'settings.danmaku',
+    title: '测试接口',
+    description: '用三条示例弹幕验证当前配置',
+  },
 ];
 
 // What is hidden: each hit as an exact-match pattern, for the video playing.
@@ -34,12 +80,12 @@ function escapePattern(text) {
 }
 
 function config() {
-  var temperature = parseFloat(settings.getText('temperature'));
+  var temperature = parseFloat(settings.getText('temperature', '0.5'));
   return {
-    format: (settings.getText('format') || 'openai').trim().toLowerCase(),
-    url: settings.getText('url').trim(),
-    key: settings.getText('key').trim(),
-    model: (settings.getText('model') || 'gpt-5').trim(),
+    format: String(settings.getText('format', 'openai') || 'openai').trim().toLowerCase(),
+    url: String(settings.getText('url', '') || '').trim(),
+    key: String(settings.getText('key', '') || '').trim(),
+    model: String(settings.getText('model', 'gpt-5') || 'gpt-5').trim(),
     temperature: isNaN(temperature) ? 0.5 : Math.min(2, Math.max(0, temperature)),
   };
 }

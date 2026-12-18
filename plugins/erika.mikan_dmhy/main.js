@@ -17,26 +17,30 @@ var SOURCE_LABELS = {
 var pluginUIEntries = [
   {
     id: 'mikan_base',
+    placement: 'settings.downloads',
     title: '蜜柑计划域名',
-    description: '默认使用 https://mikanani.me；可填写镜像或自建反代，主站不可达时自动尝试 mikanime.tv。',
+    description: '主站不可达时自动尝试 mikanime.tv',
     textSetting: { hintText: DEFAULT_MIKAN_BASE, default: DEFAULT_MIKAN_BASE },
   },
   {
     id: 'dmhy_api',
+    placement: 'settings.downloads',
     title: '动漫花园 API 地址',
-    description: '默认使用 AnimeGarden 公开接口（https://api.animes.garden），不可达时自动回退动漫花园原站 RSS。',
+    description: '不可达时自动回退原站 RSS',
     textSetting: { hintText: DEFAULT_DMHY_API, default: DEFAULT_DMHY_API },
   },
   {
     id: 'preferred_fansub',
+    placement: 'settings.downloads',
     title: '优先字幕组关键词',
-    description: '可选，多个关键词用逗号或空格分隔（例如 LoliHouse, ANi）。命中的资源会排在结果前部。',
+    description: '逗号或空格分隔，命中结果优先排序',
     textSetting: { hintText: '例如：LoliHouse, ANi', default: '' },
   },
   {
     id: 'test_connection',
+    placement: 'settings.downloads',
     title: '测试蜜柑与动漫花园连通性',
-    description: '向两站发起一次实际搜索请求，查看连通状态、响应耗时与解析条数。',
+    description: '检测两站连通状态与响应耗时',
   },
 ];
 

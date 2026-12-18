@@ -1,15 +1,13 @@
 {
   "id": "erika.lan_assistant",
   "name": "局域网助手互联",
-  "version": "1.0.0",
-  "minHostVersion": "0.1.5",
-  "description": "基于 Bern 原生跨设备 Agent 协议，支持同局域网多台 Erika 助手手动配对认证与授权，让一台电脑的助手完整操作另一台电脑的助手（如 Mac 找番并远程下到 PC）。",
+  "version": "2.0.0",
+  "minHostVersion": "0.2.0",
+  "description": "基于 Bern 原生跨设备 Agent 协议，安装后在「设置 › 局域网与远程」无缝生效，同局域网设备默认自动发现并免密直连，也支持按需开启密钥或本机弹窗确认。",
   "author": "Erika",
   "category": "tools",
   "permissions": [
-    "agent.peers",
-    "storage",
-    "ui.dialog"
+    "agent.peers"
   ],
   "icon": "icon.png",
   "iconId": "sparkles",

@@ -1,7 +1,7 @@
 {
   "id": "erika.mikan_dmhy",
   "name": "蜜柑计划 & 动漫花园",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "minHostVersion": "0.1.5",
   "description": "在下载器「添加任务」弹窗中聚合搜索蜜柑计划与动漫花园番剧磁力资源，并向内置 AI 助手开放番剧检索与一键添加下载工具。",
   "author": "Erika",
