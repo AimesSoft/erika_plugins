@@ -1,7 +1,7 @@
 // 底部进度条：画面最下面一条 2 点高的细线，长度就是播放进度。移植自 NipaPlay
-// 的「底部进度条」。开关和颜色在播放器的弹幕菜单里。
-var SHOW = { id: 'show', title: '底部进度条', enabled: true, placement: 'danmakuMenu' };
-var COLOR = { id: 'color', title: '进度条颜色', colorSetting: { default: 'red' }, placement: 'danmakuMenu' };
+// 的「底部进度条」。开关和颜色在播放器的播放设置菜单里。
+var SHOW = { id: 'show', title: '底部进度条', enabled: true, placement: 'playerMenu' };
+var COLOR = { id: 'color', title: '进度条颜色', colorSetting: { default: 'red' }, placement: 'playerMenu' };
 
 var pluginUIEntries = [SHOW, COLOR];
 

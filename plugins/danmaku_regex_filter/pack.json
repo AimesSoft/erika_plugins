@@ -1,0 +1,29 @@
+{
+  "id": "danmaku_regex_filter",
+  "name": "弹幕正则过滤规则预设",
+  "version": "2.0.0",
+  "minHostVersion": "0.2.0",
+  "description": "内置 7 组精选弹幕正则过滤规则，覆盖刷屏重复、刷观看次数、日期考古、打卡占位、有人在看、加群宣传与纯关键词，可在设置中逐条开关。",
+  "author": "Retr0",
+  "category": "danmaku",
+  "permissions": [
+    "danmaku.modify"
+  ],
+  "icon": "icon.png",
+  "iconId": "shield",
+  "media": [
+    {
+      "src": "media/demo.gif",
+      "kind": "gif",
+      "caption": "在「设置 › 弹幕」中实机逐条切换 7 组弹幕正则过滤规则开关"
+    },
+    {
+      "src": "media/preview.png",
+      "kind": "image",
+      "caption": "「设置 › 弹幕」中原生承载的 7 组精选弹幕正则过滤规则预设"
+    }
+  ],
+  "main": "main.js",
+  "priority": 45,
+  "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/danmaku_regex_filter"
+}

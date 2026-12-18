@@ -1,0 +1,34 @@
+{
+  "id": "heylyx841.danmaku_limiter",
+  "name": "弹幕限制器",
+  "version": "2.0.0",
+  "minHostVersion": "0.2.0",
+  "description": "按 1 秒分桶智能限流与原生相似度引擎合并弹幕，支持下标合并标注、跨类型合并、自定义每秒上限与相似度阈值。",
+  "author": "Heylyx841",
+  "category": "danmaku",
+  "permissions": [
+    "danmaku.modify"
+  ],
+  "icon": "icon.png",
+  "iconId": "slider.horizontal.3",
+  "media": [
+    {
+      "src": "media/demo.gif",
+      "kind": "gif",
+      "caption": "在「设置 › 弹幕」配置限流与相似弹幕合并开关，并在实机番剧画面呈现限流合并效果"
+    },
+    {
+      "src": "media/preview.png",
+      "kind": "image",
+      "caption": "「设置 › 弹幕」中原生集成的弹幕限制器 7 项限流与相似度合并配置"
+    },
+    {
+      "src": "media/merged.png",
+      "kind": "image",
+      "caption": "开启相似弹幕合并后在真实番剧高能画面中呈现的清晰合并计数效果"
+    }
+  ],
+  "main": "main.js",
+  "priority": 80,
+  "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/heylyx841.danmaku_limiter"
+}

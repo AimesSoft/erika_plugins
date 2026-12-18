@@ -1,0 +1,25 @@
+{
+  "id": "downloader_unlock",
+  "name": "下载器解锁",
+  "version": "2.0.0",
+  "minHostVersion": "0.2.0",
+  "description": "在「设置 › 下载」中提供强制解锁下载器开关，启用后在受限平台上放开内置下载器功能。",
+  "author": "Retr0",
+  "category": "tools",
+  "permissions": [
+    "system.override",
+    "storage"
+  ],
+  "icon": "icon.png",
+  "iconId": "arrow.down.circle",
+  "media": [
+    {
+      "src": "media/preview.png",
+      "kind": "image",
+      "caption": "在「设置 › 下载」原生页面中提供的「强制解锁下载器」开关"
+    }
+  ],
+  "main": "main.js",
+  "priority": 50,
+  "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/downloader_unlock"
+}

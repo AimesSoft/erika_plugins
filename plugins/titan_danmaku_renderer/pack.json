@@ -1,0 +1,42 @@
+{
+  "id": "titan_danmaku_renderer",
+  "name": "JavaScript 弹幕引擎",
+  "version": "2.0.0",
+  "minHostVersion": "0.2.0",
+  "description": "运行时按需拉取并校验外部原版 Bilibili Titan 弹幕引擎（SHA-256），在无 WebView 的轻量 DOM 桥接层中驱动真实 Titan 排版并直接映射给 Erika 原生 GPU 管线加速渲染。",
+  "author": "Retr0",
+  "category": "danmaku",
+  "permissions": [
+    "danmaku.renderer",
+    "script.external"
+  ],
+  "requires": [
+    {
+      "id": "titan-bundle",
+      "url": "https://cdn.jsdelivr.net/gh/makabaka11/web-danmaku-plugin@418555b87eda158a94b9818344978b33084e71c1/dist/titan-bundle.js",
+      "sha256": "f0c4a8ab2b2a02f2c4474918e630f12928a03ae8d50b96f88dc9078584ce0eca"
+    }
+  ],
+  "icon": "icon.png",
+  "iconId": "sparkles",
+  "media": [
+    {
+      "src": "media/demo.gif",
+      "kind": "gif",
+      "caption": "在真实番剧中启用原版 Titan 弹幕引擎并由 Erika 原生 GPU 管线流畅渲染高密度弹幕"
+    },
+    {
+      "src": "media/preview.png",
+      "kind": "image",
+      "caption": "「设置 › 弹幕」顶部原生弹幕引擎选择器已切换为 Titan（JavaScript 弹幕引擎）"
+    },
+    {
+      "src": "media/params.png",
+      "kind": "image",
+      "caption": "「设置 › 弹幕」下方原生承载的 Titan 引擎全部 10 项轨道与显示参数"
+    }
+  ],
+  "main": "main.js",
+  "priority": 60,
+  "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/titan_danmaku_renderer"
+}

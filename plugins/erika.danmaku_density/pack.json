@@ -1,9 +1,9 @@
 {
   "id": "erika.danmaku_density",
   "name": "弹幕密度图",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "minHostVersion": "0.1.0",
-  "description": "在播放画面最底部绘制整集弹幕的平滑密度分布曲线，高能名场面一目了然，支持在弹幕菜单中开关与切换曲线配色。",
+  "description": "在播放画面最底部绘制整集弹幕的平滑密度分布曲线，高能名场面一目了然，支持在播放设置菜单中开关与切换曲线配色。",
   "author": "Erika",
   "category": "danmaku",
   "permissions": [

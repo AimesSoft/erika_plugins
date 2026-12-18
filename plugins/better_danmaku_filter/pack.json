@@ -1,0 +1,30 @@
+{
+  "id": "better_danmaku_filter",
+  "name": "智能弹幕精选",
+  "version": "2.0.0",
+  "minHostVersion": "0.2.0",
+  "description": "多维度内容评分与泊松/MAD 自适应精选引擎，自动过滤刷屏、近似重复、日期打卡、广告与低信息短串，保留高价值与情感共鸣弹幕。",
+  "author": "Retr0",
+  "category": "danmaku",
+  "permissions": [
+    "danmaku.modify",
+    "ui.dialog"
+  ],
+  "icon": "icon.png",
+  "iconId": "line.3.horizontal.decrease",
+  "media": [
+    {
+      "src": "media/demo.gif",
+      "kind": "gif",
+      "caption": "在「设置 › 弹幕」查看智能弹幕精选参数与统计弹窗，并在实机番剧播放中呈现精选后的清爽弹幕"
+    },
+    {
+      "src": "media/preview.png",
+      "kind": "image",
+      "caption": "「设置 › 弹幕」原生精选参数与完整多行「最近筛选结果」统计弹窗实机截图"
+    }
+  ],
+  "main": "main.js",
+  "priority": 40,
+  "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/better_danmaku_filter"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "steam_status_sync",
+  "name": "Steam 状态同步",
+  "version": "2.2.0",
+  "minHostVersion": "0.2.0",
+  "description": "将 Erika 当前观看的番剧与分集进度实时同步到 Steam 游戏状态，通过内置远程访问接口配合 NipaPlay-Steam-Bridge 自动启停与环境变量注入。",
+  "author": "Retr0",
+  "category": "tools",
+  "permissions": [
+    "storage",
+    "player.control",
+    "system.override",
+    "ui.dialog"
+  ],
+  "icon": "icon.png",
+  "iconId": "arrow.up.right.square",
+  "media": [
+    {
+      "src": "media/preview.png",
+      "kind": "image",
+      "caption": "在「设置 › 局域网与远程」中原生承载的 Steam 状态同步配置分组"
+    }
+  ],
+  "main": "main.js",
+  "priority": 50,
+  "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/steam_status_sync"
+}

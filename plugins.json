@@ -194,9 +194,9 @@
     {
       "id": "erika.progress_strip",
       "name": "底部进度条",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "minHostVersion": "0.1.0",
-      "description": "在播放画面最底部绘制一条 2pt 极细进度线，收起控制栏沉浸看番时也能一眼掌握当前播放进度，支持在弹幕菜单中自定义颜色。",
+      "description": "在播放画面最底部绘制一条 2pt 极细进度线，收起控制栏沉浸看番时也能一眼掌握当前播放进度，支持在播放设置菜单中自定义颜色。",
       "author": "Erika",
       "category": "appearance",
       "permissions": [
@@ -224,9 +224,9 @@
     {
       "id": "erika.danmaku_density",
       "name": "弹幕密度图",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "minHostVersion": "0.1.0",
-      "description": "在播放画面最底部绘制整集弹幕的平滑密度分布曲线，高能名场面一目了然，支持在弹幕菜单中开关与切换曲线配色。",
+      "description": "在播放画面最底部绘制整集弹幕的平滑密度分布曲线，高能名场面一目了然，支持在播放设置菜单中开关与切换曲线配色。",
       "author": "Erika",
       "category": "danmaku",
       "permissions": [
@@ -466,6 +466,227 @@
       "priority": 50,
       "path": "plugins/erika.lan_assistant",
       "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/erika.lan_assistant"
+    },
+    {
+      "id": "bilibili.link_playback",
+      "name": "哔哩哔哩链接播放",
+      "version": "2.0.0",
+      "minHostVersion": "0.2.0",
+      "description": "粘贴哔哩哔哩完整视频链接或 b23.tv 短链即可直接播放，支持多 P 选集、清晰度切换、自动加载 B 站原生弹幕与可选登录态。",
+      "author": "Misuzu",
+      "category": "tools",
+      "permissions": [
+        "url.resolve"
+      ],
+      "icon": "icon.png",
+      "iconId": "link",
+      "media": [
+        {
+          "src": "media/demo.gif",
+          "kind": "gif",
+          "caption": "在 Erika 中粘贴 B 站公开视频链接直接解析播放并自动加载 B 站原生弹幕"
+        },
+        {
+          "src": "media/preview.png",
+          "kind": "image",
+          "caption": "在「设置 › 播放」中原生集成的哔哩哔哩清晰度、自动弹幕与 SESSDATA 配置分组"
+        },
+        {
+          "src": "media/playing.png",
+          "kind": "image",
+          "caption": "B 站视频直链实机播放与原始 deflate XML 弹幕实时渲染画面"
+        }
+      ],
+      "main": "main.js",
+      "priority": 50,
+      "path": "plugins/bilibili.link_playback",
+      "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/bilibili.link_playback"
+    },
+    {
+      "id": "titan_danmaku_renderer",
+      "name": "JavaScript 弹幕引擎",
+      "version": "2.0.0",
+      "minHostVersion": "0.2.0",
+      "description": "运行时按需拉取并校验外部原版 Bilibili Titan 弹幕引擎（SHA-256），在无 WebView 的轻量 DOM 桥接层中驱动真实 Titan 排版并直接映射给 Erika 原生 GPU 管线加速渲染。",
+      "author": "Retr0",
+      "category": "danmaku",
+      "permissions": [
+        "danmaku.renderer",
+        "script.external"
+      ],
+      "icon": "icon.png",
+      "iconId": "sparkles",
+      "media": [
+        {
+          "src": "media/demo.gif",
+          "kind": "gif",
+          "caption": "在真实番剧中启用 Titan JavaScript 弹幕引擎并由原生 GPU 管线流畅渲染高密度弹幕"
+        },
+        {
+          "src": "media/preview.png",
+          "kind": "image",
+          "caption": "「设置 › 弹幕」顶部原生弹幕引擎选择器已切换为 Titan（JavaScript 弹幕引擎）"
+        },
+        {
+          "src": "media/params.png",
+          "kind": "image",
+          "caption": "「设置 › 弹幕」下方原生承载的 Titan 引擎全部 10 项轨道与显示参数"
+        }
+      ],
+      "main": "main.js",
+      "priority": 60,
+      "path": "plugins/titan_danmaku_renderer",
+      "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/titan_danmaku_renderer"
+    },
+    {
+      "id": "better_danmaku_filter",
+      "name": "智能弹幕精选",
+      "version": "2.0.0",
+      "minHostVersion": "0.2.0",
+      "description": "多维度内容评分与泊松/MAD 自适应精选引擎，自动过滤刷屏、近似重复、日期打卡、广告与低信息短串，保留高价值与情感共鸣弹幕。",
+      "author": "Retr0",
+      "category": "danmaku",
+      "permissions": [
+        "danmaku.modify",
+        "ui.dialog"
+      ],
+      "icon": "icon.png",
+      "iconId": "line.3.horizontal.decrease",
+      "media": [
+        {
+          "src": "media/demo.gif",
+          "kind": "gif",
+          "caption": "在「设置 › 弹幕」查看智能弹幕精选参数与统计弹窗，并在实机番剧播放中呈现精选后的清爽弹幕"
+        },
+        {
+          "src": "media/preview.png",
+          "kind": "image",
+          "caption": "「设置 › 弹幕」原生精选参数与完整多行「最近筛选结果」统计弹窗实机截图"
+        }
+      ],
+      "main": "main.js",
+      "priority": 40,
+      "path": "plugins/better_danmaku_filter",
+      "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/better_danmaku_filter"
+    },
+    {
+      "id": "danmaku_regex_filter",
+      "name": "弹幕正则过滤规则预设",
+      "version": "2.0.0",
+      "minHostVersion": "0.2.0",
+      "description": "内置 7 组精选弹幕正则过滤规则，覆盖刷屏重复、刷观看次数、日期考古、打卡占位、有人在看、加群宣传与纯关键词，可在设置中逐条开关。",
+      "author": "Retr0",
+      "category": "danmaku",
+      "permissions": [
+        "danmaku.modify"
+      ],
+      "icon": "icon.png",
+      "iconId": "shield",
+      "media": [
+        {
+          "src": "media/demo.gif",
+          "kind": "gif",
+          "caption": "在「设置 › 弹幕」中实机逐条切换 7 组弹幕正则过滤规则开关"
+        },
+        {
+          "src": "media/preview.png",
+          "kind": "image",
+          "caption": "「设置 › 弹幕」中原生承载的 7 组精选弹幕正则过滤规则预设"
+        }
+      ],
+      "main": "main.js",
+      "priority": 45,
+      "path": "plugins/danmaku_regex_filter",
+      "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/danmaku_regex_filter"
+    },
+    {
+      "id": "downloader_unlock",
+      "name": "下载器解锁",
+      "version": "2.0.0",
+      "minHostVersion": "0.2.0",
+      "description": "在「设置 › 下载」中提供强制解锁下载器开关，启用后在受限平台上放开内置下载器功能。",
+      "author": "Retr0",
+      "category": "tools",
+      "permissions": [
+        "system.override",
+        "storage"
+      ],
+      "icon": "icon.png",
+      "iconId": "arrow.down.circle",
+      "media": [
+        {
+          "src": "media/preview.png",
+          "kind": "image",
+          "caption": "在「设置 › 下载」原生页面中提供的「强制解锁下载器」开关"
+        }
+      ],
+      "main": "main.js",
+      "priority": 50,
+      "path": "plugins/downloader_unlock",
+      "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/downloader_unlock"
+    },
+    {
+      "id": "heylyx841.danmaku_limiter",
+      "name": "弹幕限制器",
+      "version": "2.0.0",
+      "minHostVersion": "0.2.0",
+      "description": "按 1 秒分桶智能限流与原生相似度引擎合并弹幕，支持下标合并标注、跨类型合并、自定义每秒上限与相似度阈值。",
+      "author": "Heylyx841",
+      "category": "danmaku",
+      "permissions": [
+        "danmaku.modify"
+      ],
+      "icon": "icon.png",
+      "iconId": "slider.horizontal.3",
+      "media": [
+        {
+          "src": "media/demo.gif",
+          "kind": "gif",
+          "caption": "在「设置 › 弹幕」配置限流与相似弹幕合并开关，并在实机番剧画面呈现限流合并效果"
+        },
+        {
+          "src": "media/preview.png",
+          "kind": "image",
+          "caption": "「设置 › 弹幕」中原生集成的弹幕限制器 7 项限流与相似度合并配置"
+        },
+        {
+          "src": "media/merged.png",
+          "kind": "image",
+          "caption": "开启相似弹幕合并后在真实番剧高能画面中呈现的清晰合并计数效果"
+        }
+      ],
+      "main": "main.js",
+      "priority": 80,
+      "path": "plugins/heylyx841.danmaku_limiter",
+      "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/heylyx841.danmaku_limiter"
+    },
+    {
+      "id": "steam_status_sync",
+      "name": "Steam 状态同步",
+      "version": "2.2.0",
+      "minHostVersion": "0.2.0",
+      "description": "将 Erika 当前观看的番剧与分集进度实时同步到 Steam 游戏状态，通过内置远程访问接口配合 NipaPlay-Steam-Bridge 自动启停与环境变量注入。",
+      "author": "Retr0",
+      "category": "tools",
+      "permissions": [
+        "storage",
+        "player.control",
+        "system.override",
+        "ui.dialog"
+      ],
+      "icon": "icon.png",
+      "iconId": "arrow.up.right.square",
+      "media": [
+        {
+          "src": "media/preview.png",
+          "kind": "image",
+          "caption": "在「设置 › 局域网与远程」中原生承载的 Steam 状态同步配置分组"
+        }
+      ],
+      "main": "main.js",
+      "priority": 50,
+      "path": "plugins/steam_status_sync",
+      "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/steam_status_sync"
     }
   ]
 }
