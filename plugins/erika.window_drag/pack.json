@@ -1,0 +1,17 @@
+{
+  "id": "erika.window_drag",
+  "name": "窗口任意拖动",
+  "version": "1.0.0",
+  "minHostVersion": "0.2.1",
+  "description": "窗口模式下按住播放画面任意位置即可拖动窗口，支持在播放设置菜单中随时开关。",
+  "author": "Erika",
+  "category": "tools",
+  "permissions": [
+    "player.window_drag"
+  ],
+  "icon": "icon.png",
+  "iconId": "arrow.up.right.square",
+  "main": "main.js",
+  "priority": 50,
+  "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/erika.window_drag"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "erika.mpv_layout",
+  "name": "mpv 风格布局",
+  "version": "1.0.0",
+  "minHostVersion": "0.2.1",
+  "description": "将播放器控制栏切换为紧凑的 mpv 风格布局，搭配底部进度条带来更利落的观影体验，支持在播放设置菜单中随时开关。",
+  "author": "Erika",
+  "category": "appearance",
+  "pluginDepends": [
+    "erika.progress_strip"
+  ],
+  "permissions": [
+    "player.layout"
+  ],
+  "icon": "icon.png",
+  "iconId": "tv",
+  "main": "main.js",
+  "priority": 50,
+  "github": "https://github.com/AimesSoft/erika_plugins/tree/main/plugins/erika.mpv_layout"
+}

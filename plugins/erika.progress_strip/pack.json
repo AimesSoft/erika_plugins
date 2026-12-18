@@ -1,7 +1,7 @@
 {
   "id": "erika.progress_strip",
   "name": "底部进度条",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "minHostVersion": "0.1.0",
   "description": "在播放画面最底部绘制一条 2pt 极细进度线，收起控制栏沉浸看番时也能一眼掌握当前播放进度，支持在播放设置菜单中自定义颜色。",
   "author": "Erika",
